@@ -1,0 +1,39 @@
+# --- Segredos e dados pessoais (RL-063) ---
+# Nunca versionar: chaves, sessão do navegador (cookies), banco com dados de pessoas.
+.env
+.env.*
+!.env.example
+.radar/
+/navegador/
+*.db
+*.sqlite
+*.sqlite3
+cookies*.json
+storage_state*.json
+# Páginas salvas do LinkedIn para estudo/testes (contêm dados reais de pessoas)
+tests/fixtures/local/
+capturas/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# --- Playwright ---
+test-results/
+playwright-report/
+*.trace.zip
+
+# --- Sistema e editores ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
